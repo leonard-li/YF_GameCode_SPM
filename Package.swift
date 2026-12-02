@@ -22,7 +22,7 @@ let package = Package(
         .target(
             name: "YF_GameCode_Target",
             dependencies: [
-                "YF_GameCode_Binary"
+                "YF_GameCode_Binary",
                 .product(name: "YF_Core", package: "YF_Core_SPM")
             ]
         ),
